@@ -1,6 +1,6 @@
-CREATE DATABASE bai4_db;
+CREATE DATABASE bt4ss13;
 
-USE bai4_db;
+USE bt4ss13;
 
 -- 1. Bảng Bệnh nhân (Patients)
 CREATE TABLE Patients (
